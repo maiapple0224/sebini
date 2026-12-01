@@ -1,10 +1,8 @@
-# sebini
-<!DOCTYPE html>
 <html lang="ko">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>페이지 제목이 여기에 들어갑니다.</title>
+  <title>들어가지마라고.</title>
   <style>
     :root {
       --bg: #0d1117;
